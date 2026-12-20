@@ -33,7 +33,13 @@
          ======================================================== -->
     <section class="blog-hero" id="blog-hero" aria-labelledby="blog-hero-title">
       <div class="blog-hero-inner">
-        <div class="blog-hero-copy">
+          <div class="blog-hero-copy">
+          <nav class="blog-breadcrumbs" aria-label="Breadcrumb">
+            <a href="../../../index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">PetSathi Blog</span>
+          </nav>
+
           <div class="blog-eyebrow">
             <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
             <span>PetSathi Blog &bull; Care Guides</span>
@@ -47,18 +53,33 @@
             at every stage of life.
           </p>
 
+          <div class="blog-hero-stats" aria-label="Blog highlights">
+            <span class="blog-hero-stat-pill">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              8 Care Categories
+            </span>
+            <span class="blog-hero-stat-pill">
+              <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+              8 Complete Guides
+            </span>
+            <span class="blog-hero-stat-pill">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              Featured Spotlights
+            </span>
+          </div>
+
           <div class="blog-hero-actions">
             <a class="button" href="#blog-categories">
               Explore Categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
-            <a class="button button-outline" href="articles.html">
+            <a class="button button-outline" href="all-articles.html">
               Browse All Articles
             </a>
           </div>
 
           <div class="blog-hero-note">
             <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
-            Practical reading across 8 specialized pet care topics.
+            <span>Practical reading across 8 specialized pet care topics.</span>
           </div>
         </div>
 
@@ -86,9 +107,89 @@
     </section>
 
     <!-- ========================================================
-         2. BLOG CATEGORIES SECTION (8 Categories)
+         2. QUICK NAVIGATION & SEARCH (Matches PetSathi .guides-nav-strip)
          ======================================================== -->
-    <section class="blog-section" id="blog-categories" aria-labelledby="categories-heading">
+    <section class="blog-quick-nav-band" id="quick-navigation" aria-label="Quick Navigation and Article Search">
+      <nav class="guides-nav-strip" aria-label="Jump to blog sections">
+        <div class="quick-nav-decor decor-top-left" aria-hidden="true">
+          <i class="fa-solid fa-paw decor-paw decor-paw-1"></i>
+          <i class="fa-solid fa-paw decor-paw decor-paw-2"></i>
+        </div>
+
+        <div class="quick-nav-decor decor-bottom-right" aria-hidden="true">
+          <i class="fa-solid fa-paw decor-paw decor-paw-3"></i>
+          <i class="fa-solid fa-paw decor-paw decor-paw-4"></i>
+        </div>
+
+        <div class="quick-nav-header">
+          <div class="quick-nav-eyebrow-wrap">
+            <span class="quick-nav-line"></span>
+            <div class="quick-nav-badge">
+              <i class="fa-regular fa-compass" aria-hidden="true"></i>
+              <span>QUICK NAVIGATION &amp; FILTER</span>
+            </div>
+            <span class="quick-nav-line"></span>
+          </div>
+          <h2 class="quick-nav-title">
+            Jump to <span>Blog Sections &amp; Guides</span>
+          </h2>
+        </div>
+
+        <search aria-label="Search blog articles">
+          <form class="guides-nav-search-wrap" method="get" action="all-articles.html">
+            <label for="blogHomeSearchInput" class="visually-hidden">Search all PetSathi blog articles</label>
+            <div class="guides-nav-search-row">
+              <div class="guides-nav-search-bar">
+                <i class="fa-solid fa-magnifying-glass guides-nav-search-icon" aria-hidden="true"></i>
+                <input
+                  type="search"
+                  id="blogHomeSearchInput"
+                  name="q"
+                  class="guides-nav-search-input"
+                  placeholder="Search articles by keyword (e.g. nutrition, adoption, puppy, senior)..."
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="search"
+                />
+              </div>
+              <button type="submit" class="guides-nav-reset-btn">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <span>Search Library</span>
+              </button>
+            </div>
+          </form>
+        </search>
+
+        <div class="guides-nav-grid">
+          <a href="#blog-categories" class="guide-nav-item active">
+            <span class="guide-nav-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+            <span class="guide-nav-label">8 Categories</span>
+          </a>
+          <a href="#featured-articles" class="guide-nav-item">
+            <span class="guide-nav-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+            <span class="guide-nav-label">Featured Picks</span>
+          </a>
+          <a href="#reading-philosophy" class="guide-nav-item">
+            <span class="guide-nav-icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+            <span class="guide-nav-label">Topic Directory</span>
+          </a>
+          <a href="#latest-articles" class="guide-nav-item">
+            <span class="guide-nav-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+            <span class="guide-nav-label">Latest Articles</span>
+          </a>
+          <a href="all-articles.html" class="guide-nav-item">
+            <span class="guide-nav-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+            <span class="guide-nav-label">All Articles Library</span>
+          </a>
+        </div>
+      </nav>
+    </section>
+
+    <!-- ========================================================
+         3. BLOG CATEGORIES SECTION (8 Categories, White background)
+         ======================================================== -->
+    <section class="blog-section blog-section-white" id="blog-categories" aria-labelledby="categories-heading">
       <div class="section-wrap">
         <div class="blog-topics-heading">
           <svg class="corner-wave wave-tl" viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg"
@@ -374,9 +475,133 @@
     </section>
 
     <!-- ========================================================
-         4. LATEST ARTICLES & EXPLORE ALL ARTICLES
+         5. EDITORIAL STANDARDS & TOPIC INDEX (Mint Band - Non-Card Section)
          ======================================================== -->
-    <section class="blog-section" id="latest-articles" aria-labelledby="latest-heading">
+    <section class="blog-section blog-section-mint" id="reading-philosophy" aria-labelledby="philosophy-heading">
+      <div class="section-wrap">
+        <div class="blog-topics-heading">
+          <svg class="corner-wave wave-tl" viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path d="M0 0 L220 0 C175 12 130 22 95 20 C60 18 30 32 0 60 Z" fill="#d8e8ce" opacity="0.7" />
+            <path d="M0 0 L220 0 C165 24 120 40 85 46 C50 52 22 82 6 104 C2 114 0 122 0 130 Z" fill="#edf6e6"
+              opacity="0.95" />
+          </svg>
+          <svg class="corner-wave wave-br" viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path d="M220 130 L0 130 C45 118 90 108 125 110 C160 112 190 98 220 70 Z" fill="#d8e8ce" opacity="0.7" />
+            <path d="M220 130 L0 130 C55 106 100 90 135 84 C170 78 198 48 214 26 C218 16 220 8 220 0 Z" fill="#edf6e6"
+              opacity="0.95" />
+          </svg>
+          <span class="heading-paw paw-left-1" aria-hidden="true"><i class="fa-solid fa-paw"></i></span>
+          <span class="heading-paw paw-right-1" aria-hidden="true"><i class="fa-solid fa-paw"></i></span>
+
+          <div class="heading-content">
+            <span class="heading-label">
+              <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+              Topic Quick Reference
+            </span>
+            <h2 id="philosophy-heading">Care Philosophy &amp; <span>Topic Index</span></h2>
+            <p>
+              See how every PetSathi guide is organized so you can quickly find practical answers
+              across daily care, nutrition, behaviour, and life stages.
+            </p>
+          </div>
+        </div>
+
+        <div class="blog-editorial-split">
+          <div class="blog-editorial-copy">
+            <h3>Written for Real Homes &amp; Everyday Care</h3>
+            <p>
+              Our editorial guides combine calm home routines with proactive wellness observation, giving
+              pet parents clear, jargon-free checklists they can follow right away.
+            </p>
+            <ul class="blog-pillar-list">
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <div>
+                  <b>Actionable Step-by-Step Routines</b>
+                  <span>Focused 4&ndash;6 minute reads designed for busy mornings, training walks, and bathtime.</span>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <div>
+                  <b>Tailored to Every Life Stage</b>
+                  <span>Dedicated care habits for new rescues, playful puppies &amp; kittens, and aging seniors.</span>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <div>
+                  <b>Veterinary-Informed Guidance</b>
+                  <span>Educational advice paired with responsible reminders on when to consult your vet.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="blog-index-table-wrap">
+            <table class="blog-index-table">
+              <caption>Direct Category Quick Index</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Category</th>
+                  <th scope="col">Primary Focus</th>
+                  <th scope="col">Open</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pet Care</td>
+                  <td>Grooming, coat &amp; paw hygiene</td>
+                  <td><a href="categories/pet-care.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Pet Health</td>
+                  <td>Early signs &amp; routine vet checks</td>
+                  <td><a href="categories/pet-health.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Nutrition</td>
+                  <td>Portions &amp; bowl ingredients</td>
+                  <td><a href="categories/nutrition.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Training &amp; Behaviour</td>
+                  <td>Positive reinforcement skills</td>
+                  <td><a href="categories/training-behaviour.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Adoption</td>
+                  <td>First 30 days transition support</td>
+                  <td><a href="categories/adoption.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Travel &amp; Lifestyle</td>
+                  <td>Road trips &amp; carrier comfort</td>
+                  <td><a href="categories/travel-lifestyle.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Puppy &amp; Kitten Care</td>
+                  <td>Sleep, feeding &amp; socialization</td>
+                  <td><a href="categories/puppy-kitten-care.html">Explore &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td>Senior Pet Care</td>
+                  <td>Joint support &amp; cozy aging</td>
+                  <td><a href="categories/senior-pet-care.html">Explore &rarr;</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         6. LATEST ARTICLES & EXPLORE ALL ARTICLES (White background)
+         ======================================================== -->
+    <section class="blog-section blog-section-white" id="latest-articles" aria-labelledby="latest-heading">
       <div class="section-wrap">
         <div class="blog-topics-heading">
           <svg class="corner-wave wave-tl" viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg"
@@ -567,7 +792,7 @@
               Search and filter every published guide across all eight categories in our complete PetSathi Articles Library.
             </p>
           </div>
-          <a class="button" href="articles.html">
+          <a class="button" href="all-articles.html">
             Explore All Articles <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
@@ -575,24 +800,26 @@
     </section>
 
     <!-- ========================================================
-         5. FINAL CALL TO ACTION SECTION
+         7. FINAL CALL TO ACTION SECTION
          ======================================================== -->
-    <section class="cta section-wrap" aria-labelledby="blog-cta-heading">
-      <div>
-        <div class="eyebrow">EXPLORE MORE PETSATHI RESOURCES</div>
-        <h2 id="blog-cta-heading">Every Companion Deserves <em>Thoughtful Care.</em></h2>
-        <p>
-          Dive into species-specific care handbooks, book trusted local pet care services, or test your
-          pet care knowledge in the interactive PetSathi Games Zone.
-        </p>
-      </div>
-      <div class="cta-actions">
-        <a class="button button-light" href="../pets/index.html">
-          Explore Pet Guides <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-        </a>
-        <a class="button button-outline" href="../games/index.html">
-          Visit Games Zone
-        </a>
+    <section class="blog-cta-band" aria-labelledby="blog-cta-heading">
+      <div class="cta section-wrap">
+        <div>
+          <div class="eyebrow">EXPLORE MORE PETSATHI RESOURCES</div>
+          <h2 id="blog-cta-heading">Every Companion Deserves <em>Thoughtful Care.</em></h2>
+          <p>
+            Dive into species-specific care handbooks, book trusted local pet care services, or test your
+            pet care knowledge in the interactive PetSathi Games Zone.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a class="button button-light" href="../pets/index.html">
+            Explore Pet Guides <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <a class="button button-outline" href="../games/index.html">
+            Visit Games Zone
+          </a>
+        </div>
       </div>
     </section>
   </main>

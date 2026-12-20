@@ -633,6 +633,11 @@ h2:focus:not(:focus-visible) {
   color: var(--blog-green);
   font-size: 0.92rem;
   font-weight: 700;
+  text-decoration: none;
+}
+
+.blog-read-link:hover {
+  color: var(--blog-dark);
 }
 
 /* --------------------------------------------------------------------------
@@ -732,6 +737,14 @@ h2:focus:not(:focus-visible) {
   gap: 16px;
 }
 
+.blog-search-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--blog-dark);
+  margin-bottom: -4px;
+}
+
 .blog-search-row {
   display: flex;
   flex-wrap: wrap;
@@ -755,21 +768,21 @@ h2:focus:not(:focus-visible) {
 
 .blog-search-input {
   width: 100%;
-  min-block-size: 46px;
-  padding: 10px 42px;
-  border: 1.5px solid #cfe0c8;
+  min-block-size: 48px;
+  padding: 10px 46px 10px 42px;
+  border: 1.5px solid #b8d0af;
   border-radius: 999px;
   background: #ffffff;
   color: var(--blog-ink);
   font: inherit;
-  font-size: 0.96rem;
+  font-size: max(1rem, 1em);
 }
 
 .blog-clear-btn {
   position: absolute;
-  right: 10px;
-  width: 32px;
-  height: 32px;
+  right: 6px;
+  width: 38px;
+  height: 38px;
   border: 0;
   border-radius: 50%;
   background: transparent;
@@ -781,6 +794,19 @@ h2:focus:not(:focus-visible) {
 
 .blog-clear-btn.is-visible {
   display: grid;
+}
+
+@media (pointer: coarse) {
+  .blog-search-input,
+  .blog-filter-pill {
+    min-block-size: 44px;
+  }
+
+  .blog-clear-btn {
+    width: 44px;
+    height: 44px;
+    right: 4px;
+  }
 }
 
 .blog-filter-pills {

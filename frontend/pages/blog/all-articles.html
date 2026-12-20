@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Browse and search every PetSathi Blog article in one place. Filter by category or keyword across Pet Care, Pet Health, Nutrition, Training & Behaviour, Adoption, Travel & Lifestyle, Puppy & Kitten Care, and Senior Pet Care." />
+  <title>All Blog Articles | PetSathi Blog</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="../../css/global.css" />
+  <link rel="stylesheet" href="../../css/home.css" />
+  <link rel="stylesheet" href="../../css/inner.css" />
+  <link rel="stylesheet" href="./css/blog.css" />
+</head>
+
+<body class="blog-page">
+  <a class="skip-link" href="#main-content">Skip to All Blog Articles</a>
+
+  <div id="header" data-root="../../../"></div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero / Introduction -->
+    <section class="blog-sub-hero" aria-labelledby="all-articles-heading">
+      <div class="blog-sub-hero-inner">
+        <nav class="blog-breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Blog Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">All Articles</span>
+        </nav>
+
+        <div class="blog-eyebrow">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+          <span>Complete Library &bull; 8 Guides</span>
+        </div>
+
+        <h1 id="all-articles-heading">All PetSathi <em>Blog Articles</em></h1>
+        <p>
+          Explore every published PetSathi guide in one organized collection. Search by keyword or
+          filter by category to find trusted advice for your dog, cat, puppy, kitten, or senior companion.
+        </p>
+      </div>
+    </section>
+
+    <!-- Articles Search, Filter & Listing -->
+    <section class="blog-section" aria-label="Browse All Blog Articles">
+      <div class="section-wrap">
+        <search aria-label="Search and filter blog articles">
+          <form id="allArticlesFilterForm" class="blog-filter-box" method="get" action="all-articles.html">
+            <label for="articleSearchInput" class="blog-search-label">
+              Search articles by title or keyword
+            </label>
+
+            <div class="blog-search-row">
+              <div class="blog-search-wrap">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input
+                  type="search"
+                  id="articleSearchInput"
+                  name="q"
+                  class="blog-search-input"
+                  placeholder="Search pet care, nutrition, adoption..."
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="search"
+                />
+                <button
+                  type="button"
+                  id="clearArticleSearch"
+                  class="blog-clear-btn"
+                  aria-label="Clear search text"
+                >
+                  <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+              </div>
+              <button type="button" id="resetArticleFilters" class="button button-small button-outline">
+                Reset Filters
+              </button>
+            </div>
+
+            <div class="blog-filter-pills" role="group" aria-label="Filter articles by category">
+              <button type="button" class="blog-filter-pill active" data-cat="all" aria-pressed="true">All Categories</button>
+              <button type="button" class="blog-filter-pill" data-cat="pet-care" aria-pressed="false">Pet Care</button>
+              <button type="button" class="blog-filter-pill" data-cat="pet-health" aria-pressed="false">Pet Health</button>
+              <button type="button" class="blog-filter-pill" data-cat="nutrition" aria-pressed="false">Nutrition</button>
+              <button type="button" class="blog-filter-pill" data-cat="training-behaviour" aria-pressed="false">Training &amp; Behaviour</button>
+              <button type="button" class="blog-filter-pill" data-cat="adoption" aria-pressed="false">Adoption</button>
+              <button type="button" class="blog-filter-pill" data-cat="travel-lifestyle" aria-pressed="false">Travel &amp; Lifestyle</button>
+              <button type="button" class="blog-filter-pill" data-cat="puppy-kitten-care" aria-pressed="false">Puppy &amp; Kitten Care</button>
+              <button type="button" class="blog-filter-pill" data-cat="senior-pet-care" aria-pressed="false">Senior Pet Care</button>
+            </div>
+
+            <p id="filterStatus" role="status" aria-live="polite" style="margin:0; font-size:0.9rem; color:var(--blog-muted);">
+              Showing all 8 articles
+            </p>
+          </form>
+        </search>
+
+        <div id="allArticlesGrid" class="blog-latest-grid">
+          <article class="blog-article-card" data-category="adoption" data-keywords="rescue shelter 3-3-3 adopted pet routine decompression first month">
+            <div class="blog-card-media">
+              <span class="blog-card-pill"><i class="fa-solid fa-star" aria-hidden="true"></i> Featured</span>
+              <img
+                src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Happy newly adopted golden puppy walking on grass in warm sunlight"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/adoption.html">Adoption</a>
+                <span>6 min read</span>
+              </div>
+              <h3>The First 30 Days Home: Building Calm Routines for Adopted Pets</h3>
+              <p>Learn how the gentle 3-3-3 adjustment timeline helps newly rescued dogs and cats settle in, build trust, and feel safe at home.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/first-30-days-adopted-pet.html">
+                  Read More<span class="visually-hidden"> about The First 30 Days Home</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="pet-health" data-keywords="vet wellness symptoms health check appetite water intake cat dog">
+            <div class="blog-card-media">
+              <span class="blog-card-pill"><i class="fa-solid fa-star" aria-hidden="true"></i> Featured</span>
+              <img
+                src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Caregiver gently examining and comforting an attentive tabby cat"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/pet-health.html">Pet Health</a>
+                <span>5 min read</span>
+              </div>
+              <h3>Reading Daily Pet Health Signals Before Small Concerns Grow</h3>
+              <p>Track everyday energy, water intake, coat condition, and posture baselines so subtle concerns get noticed early.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/daily-pet-health-signals.html">
+                  Read More<span class="visually-hidden"> about Reading Daily Pet Health Signals</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="pet-care" data-keywords="grooming brushing coat hydration paws summer winter bath hygiene">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Smiling golden retriever receiving calm coat brushing indoors"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/pet-care.html">Pet Care</a>
+                <span>4 min read</span>
+              </div>
+              <h3>Seasonal Hydration &amp; Coat Care Checklist for Every Pet</h3>
+              <p>Keep skin hydrated, shedding under control, and sensitive paws protected across humid summers and crisp winter mornings.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/seasonal-hydration-coat-care.html">
+                  Read More<span class="visually-hidden"> about Seasonal Hydration and Coat Care Checklist</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="nutrition" data-keywords="food diet bowl ingredients kibble protein meals dog cat treats">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Balanced dry pet meal served neatly in a clean feeding bowl"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/nutrition.html">Nutrition</a>
+                <span>5 min read</span>
+              </div>
+              <h3>Balanced Bowl Basics: Reading Ingredients for Dogs &amp; Cats</h3>
+              <p>Understand essential proteins, healthy fats, balanced portion sizes, and everyday pantry foods to keep safely out of reach.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/balanced-bowl-nutrition.html">
+                  Read More<span class="visually-hidden"> about Balanced Bowl Basics</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="training-behaviour" data-keywords="training behaviour leash pulling walk positive reinforcement rewards treats">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Attentive young dog practicing positive outdoor focus training"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/training-behaviour.html">Training &amp; Behaviour</a>
+                <span>6 min read</span>
+              </div>
+              <h3>Positive Reinforcement Games That Calm Leash Pulling</h3>
+              <p>Simple reward-timing habits and relaxing sniff breaks that turn daily neighborhood walks into joyful bonding.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/positive-reinforcement-training.html">
+                  Read More<span class="visually-hidden"> about Positive Reinforcement Games That Calm Leash Pulling</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="travel-lifestyle" data-keywords="travel road trip car carrier crate vacation outdoors id tags">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Alert beagle companion looking curious ahead of a weekend trip"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/travel-lifestyle.html">Travel &amp; Lifestyle</a>
+                <span>5 min read</span>
+              </div>
+              <h3>Stress-Free Road Trips &amp; Carrier Comfort With Your Pet</h3>
+              <p>Plan smart rest stops, updated ID tags, and gradual carrier familiarization before setting off on holiday adventures.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/stress-free-pet-travel.html">
+                  Read More<span class="visually-hidden"> about Stress-Free Road Trips and Carrier Comfort</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="puppy-kitten-care" data-keywords="puppy kitten sleep crate litter feeding socialization vaccine young pet">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Curious young tabby kitten looking up attentively indoors"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/puppy-kitten-care.html">Puppy &amp; Kitten Care</a>
+                <span>6 min read</span>
+              </div>
+              <h3>Week-by-Week Sleep, Feeding &amp; Socialization for Young Pets</h3>
+              <p>Build confident lifelong manners with short naps, gentle crate or litter introductions, and calm household sounds.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/puppy-kitten-first-weeks.html">
+                  Read More<span class="visually-hidden"> about Week-by-Week Sleep, Feeding and Socialization</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-article-card" data-category="senior-pet-care" data-keywords="senior older pet joints arthritis orthopedic bed comfort elderly dog cat">
+            <div class="blog-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Gentle senior companion dog resting calmly in warm afternoon light"
+                loading="lazy"
+              />
+            </div>
+            <div class="blog-article-body">
+              <div class="blog-article-meta">
+                <a class="blog-meta-cat" href="categories/senior-pet-care.html">Senior Pet Care</a>
+                <span>5 min read</span>
+              </div>
+              <h3>Joint Comfort, Cozy Naps &amp; Gentle Care for Senior Pets</h3>
+              <p>Small home adjustments like non-slip rugs, raised bowls, and supportive orthopedic beds make golden years happier.</p>
+              <div class="blog-article-footer">
+                <a class="card-link blog-read-link" href="articles/caring-for-senior-pets.html">
+                  Read More<span class="visually-hidden"> about Joint Comfort, Cozy Naps and Gentle Care for Senior Pets</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="noArticlesMatch" class="blog-empty-state" hidden>
+          <h3>No matching articles found</h3>
+          <p>We couldn&apos;t find an article matching that keyword or category. Clear your search or switch to All Categories to explore all 8 guides.</p>
+          <button type="button" id="emptyResetBtn" class="button button-small">Show All Articles</button>
+        </div>
+
+        <div class="sibling-cats-row" aria-label="Navigation back to Blog Home">
+          <a href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to PetSathi Blog Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section-wrap" aria-labelledby="all-articles-cta-heading">
+      <div>
+        <div class="eyebrow">MORE FROM PETSATHI</div>
+        <h2 id="all-articles-cta-heading">Ready for Species Guides or <em>Local Care?</em></h2>
+        <p>Return to the Blog Homepage or pair what you read with PetSathi&apos;s Pet Guides and Local Care Services.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="button button-light" href="index.html">Back to Blog Home <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="button button-outline" href="../pets/index.html">Explore Pet Guides</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../../js/main.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById("allArticlesFilterForm");
+      const input = document.getElementById("articleSearchInput");
+      const clearBtn = document.getElementById("clearArticleSearch");
+      const resetBtn = document.getElementById("resetArticleFilters");
+      const emptyReset = document.getElementById("emptyResetBtn");
+      const pills = Array.from(document.querySelectorAll(".blog-filter-pill"));
+      const cards = Array.from(document.querySelectorAll("#allArticlesGrid .blog-article-card"));
+      const emptyBox = document.getElementById("noArticlesMatch");
+      const statusEl = document.getElementById("filterStatus");
+
+      let activeCat = "all";
+      let statusTimer = null;
+
+      function updateStatusText(count, q, immediate) {
+        if (!statusEl) return;
+        const nextText = count === cards.length && activeCat === "all" && !q
+          ? "Showing all " + cards.length + " articles"
+          : "Showing " + count + " matching article" + (count === 1 ? "" : "s");
+
+        window.clearTimeout(statusTimer);
+        if (immediate) {
+          statusEl.textContent = nextText;
+        } else {
+          statusTimer = window.setTimeout(function () {
+            statusEl.textContent = nextText;
+          }, 220);
+        }
+      }
+
+      function applyFilters(immediateAnnouncement) {
+        const q = (input ? input.value : "").trim().toLowerCase();
+        if (clearBtn) clearBtn.classList.toggle("is-visible", q.length > 0);
+
+        let count = 0;
+        cards.forEach(function (card) {
+          const catMatch = activeCat === "all" || card.getAttribute("data-category") === activeCat;
+          const haystack = (
+            card.textContent + " " + (card.getAttribute("data-keywords") || "")
+          ).toLowerCase();
+          const textMatch = !q || haystack.includes(q);
+          const show = catMatch && textMatch;
+          card.hidden = !show;
+          if (show) count += 1;
+        });
+
+        if (emptyBox) emptyBox.hidden = count > 0;
+        updateStatusText(count, q, Boolean(immediateAnnouncement));
+      }
+
+      function setActiveCat(slug) {
+        activeCat = slug || "all";
+        pills.forEach(function (pill) {
+          const match = pill.getAttribute("data-cat") === activeCat;
+          pill.classList.toggle("active", match);
+          pill.setAttribute("aria-pressed", String(match));
+        });
+        applyFilters(true);
+      }
+
+      function resetAll() {
+        if (input) input.value = "";
+        setActiveCat("all");
+      }
+
+      if (form) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          applyFilters(true);
+        });
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          setActiveCat(pill.getAttribute("data-cat"));
+        });
+      });
+
+      if (input) {
+        input.addEventListener("input", function () {
+          applyFilters(false);
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener("click", function () {
+          if (input) {
+            input.value = "";
+            input.focus();
+          }
+          applyFilters(true);
+        });
+      }
+
+      if (resetBtn) resetBtn.addEventListener("click", resetAll);
+      if (emptyReset) emptyReset.addEventListener("click", resetAll);
+
+      const params = new URLSearchParams(window.location.search);
+      const initialQuery = params.get("q");
+      if (input && initialQuery) {
+        input.value = initialQuery;
+      }
+      const initialCat = params.get("category");
+      if (initialCat && pills.some(function (p) { return p.getAttribute("data-cat") === initialCat; })) {
+        setActiveCat(initialCat);
+      } else if (initialQuery) {
+        applyFilters(true);
+      }
+    })();
+  </script>
+</body>
+
+</html>
